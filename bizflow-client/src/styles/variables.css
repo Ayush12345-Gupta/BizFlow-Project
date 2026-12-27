@@ -1,0 +1,26 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f5f7fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --type-page-title: clamp(24px, 2.2vw, 28px);
+  --type-section-heading: 20px;
+  --type-card-heading: 17px;
+  --type-body: 15px;
+  --type-table: 14px;
+  --type-navigation: 15px;
+  --type-label: 14px;
+  --type-input: 16px;
+  --type-helper: 13px;
+  --line-height-heading: 1.25;
+  --line-height-body: 1.55;
+
+  --color-primary: #3157d5;
+  --color-text: #172033;
+  --color-muted: #64748b;
+  --color-surface: #ffffff;
+  --color-border: #e2e8f0;
+  --radius-card: 12px;
+}

@@ -1,0 +1,230 @@
+.business-app {
+  font-size: var(--type-body);
+  line-height: var(--line-height-body);
+}
+
+.business-app p,
+.business-app li,
+.business-app dd,
+.business-app dt {
+  font-size: var(--type-body);
+  line-height: var(--line-height-body);
+}
+
+.business-app h1 {
+  font-size: var(--type-page-title);
+  line-height: var(--line-height-heading);
+}
+
+.business-app h2 {
+  font-size: var(--type-section-heading);
+  line-height: var(--line-height-heading);
+}
+
+.business-app h3 {
+  font-size: var(--type-card-heading);
+  line-height: var(--line-height-heading);
+}
+
+.business-app h4,
+.business-app h5 {
+  font-size: 16px;
+  line-height: var(--line-height-heading);
+}
+
+.business-app :is(
+  .approval-discovery-intro h2,
+  .businesses-page-intro h2,
+  .new-app-intro h2,
+  .apps-intro h2,
+  .compliance-intro h2,
+  .doc-title
+) {
+  font-size: var(--type-page-title);
+  line-height: var(--line-height-heading);
+}
+
+.business-app :is(
+  .dashboard-card-heading h2,
+  .popover-heading h2,
+  .business-profile-card h2,
+  .approval-result-card h2
+) {
+  font-size: var(--type-card-heading);
+}
+
+.business-app :is(
+  .approval-results-heading h3,
+  .compliance-panel-heading h3,
+  .new-app-panel-head h3,
+  .doc-panel-title,
+  .business-details-heading h3,
+  .compliance-details-heading h3
+) {
+  font-size: var(--type-section-heading);
+}
+
+.business-app .app-detail-hero h2 {
+  font-size: var(--type-page-title);
+  line-height: var(--line-height-heading);
+}
+
+.business-app :is(.business-nav-link, .business-logout) {
+  font-size: var(--type-navigation);
+  line-height: 1.4;
+}
+
+.business-app .business-logo {
+  font-size: 19px;
+}
+
+.business-app .business-nav-label {
+  font-size: var(--type-helper);
+  line-height: 1.4;
+}
+
+.business-app .sidebar-security :is(strong, small) {
+  font-size: var(--type-helper);
+}
+
+.business-app :is(.businesses-results strong, .notification-item strong) {
+  font-size: var(--type-body);
+}
+
+.business-app .businesses-results span {
+  font-size: var(--type-helper);
+}
+
+.business-app .profile-menu-copy strong {
+  font-size: var(--type-helper);
+}
+
+.business-app :is(label, [class*="label"]) {
+  font-size: var(--type-label);
+  line-height: 1.4;
+}
+
+.business-app :is(input, select, textarea) {
+  font-size: var(--type-input);
+  line-height: 1.4;
+}
+
+.business-app :is(button, a) {
+  font-size: var(--type-navigation);
+  line-height: 1.4;
+}
+
+.business-app :is(th, td) {
+  font-size: var(--type-table);
+  line-height: 1.45;
+}
+
+.business-app span[class] {
+  font-size: var(--type-label);
+  line-height: 1.4;
+}
+
+.business-app :is(span[class*="status"], span[class*="badge"], span.sidebar-count, span.notification-dot) {
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.business-app .business-logo span {
+  font-size: 19px;
+}
+
+.business-app .business-nav-link span {
+  font-size: var(--type-navigation);
+}
+
+.business-app td strong {
+  font-size: var(--type-table);
+}
+
+.business-app [class*="summary"] > div > span,
+.business-app [class*="summary"] > span {
+  font-size: var(--type-label);
+  line-height: 1.4;
+}
+
+.business-app :is(
+  small,
+  [class*="helper"],
+  [class*="hint"],
+  [class*="meta"],
+  [class*="eyebrow"],
+  span[class*="helper"],
+  span[class*="hint"],
+  span[class*="meta"],
+  span[class*="eyebrow"]
+) {
+  font-size: var(--type-helper);
+  line-height: 1.45;
+}
+
+.business-app :is([class*="status"], [class*="badge"]) {
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.business-app .notification-dot {
+  min-width: 18px;
+  height: 18px;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.business-app .header-popover h2 {
+  font-size: var(--type-card-heading);
+}
+
+.business-app .header-popover :is(span, small) {
+  font-size: var(--type-helper);
+}
+
+.business-app .modal-header h2 {
+  font-size: var(--type-section-heading);
+}
+
+.auth-page {
+  font-size: var(--type-body);
+  line-height: var(--line-height-body);
+}
+
+.auth-page .auth-form-heading h2 {
+  font-size: var(--type-page-title);
+  line-height: var(--line-height-heading);
+}
+
+.auth-page :is(.brand-intro p, .auth-form-heading p) {
+  font-size: var(--type-body);
+  line-height: var(--line-height-body);
+}
+
+.auth-page .form-label {
+  font-size: var(--type-label);
+  line-height: 1.4;
+}
+
+.auth-page .form-input {
+  font-size: var(--type-input);
+  line-height: 1.4;
+}
+
+.auth-page :is(.checkbox-label, .text-link, .auth-switch, .back-link, .button.auth-submit) {
+  font-size: var(--type-navigation);
+  line-height: 1.45;
+}
+
+.auth-page :is(.field-hint, .field-error, .form-status, .auth-security, small) {
+  font-size: var(--type-helper);
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+  .business-app :is(.approval-discovery-intro h2, .businesses-page-intro h2, .new-app-intro h2, .apps-intro h2, .compliance-intro h2, .doc-title),
+  .business-app .business-heading h1,
+  .auth-page .auth-form-heading h2 {
+    font-size: 24px;
+  }
+}

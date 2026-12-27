@@ -1,0 +1,66 @@
+name: BizFlow CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  server-tests:
+    name: Backend Tests
+    runs-on: ubuntu-latest
+    services:
+      mongodb:
+        image: mongo:7
+        ports:
+          - 27017:27017
+        options: >-
+          --health-cmd "mongosh --eval 'db.adminCommand(\"ping\")'"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      NODE_ENV: test
+      TEST_MONGO_URI: mongodb://127.0.0.1:27017/bizflow_ci_test
+      JWT_SECRET: bizflow_ci_isolated_test_secret_key_32chars_min
+      CLIENT_URL: http://localhost:5173
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: bizflow-server/package-lock.json
+      - name: Install backend dependencies
+        working-directory: bizflow-server
+        run: npm ci
+      - name: Audit backend production dependencies
+        working-directory: bizflow-server
+        run: npm audit --omit=dev --audit-level=high
+      - name: Run backend test suite against isolated test DB
+        working-directory: bizflow-server
+        run: npm test
+
+  client-checks:
+    name: Frontend Unit Tests & Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: bizflow-client/package-lock.json
+      - name: Install frontend dependencies
+        working-directory: bizflow-client
+        run: npm ci
+      - name: Audit frontend production dependencies
+        working-directory: bizflow-client
+        run: npm audit --omit=dev --audit-level=high
+      - name: Run frontend unit tests
+        working-directory: bizflow-client
+        run: npm run test:unit
+      - name: Run production build
+        working-directory: bizflow-client
+        run: npm run build

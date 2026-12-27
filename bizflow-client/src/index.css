@@ -1,0 +1,15 @@
+@import './styles/variables.css';
+@import './styles/global.css';
+@import './styles/auth.css';
+@import './styles/auth-responsive.css';
+@import './styles/dashboard.css';
+@import './styles/business-dashboard.css';
+@import './styles/businesses.css';
+@import './styles/approval-discovery.css';
+@import './styles/new-application.css';
+@import './styles/applications.css';
+@import './styles/documents.css';
+@import './styles/compliance.css';
+@import './styles/typography.css';
+@import './styles/officer-dashboard.css';
+@import './styles/admin.css';

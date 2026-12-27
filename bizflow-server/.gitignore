@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+uploads/*
+!uploads/.gitkeep
+uploads-test/
+uploads-e2e/
+backups/
+logs/
+coverage/
+*.log
+*.tmp
+.DS_Store

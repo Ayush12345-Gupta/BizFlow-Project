@@ -1,0 +1,32 @@
+{
+  "name": "bizflow-client",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:unit": "node --test tests/*.test.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "test:e2e:roles": "node tests/role-registration.e2e.mjs",
+    "test:e2e:workflows": "node tests/workflow-management.e2e.mjs",
+    "test:e2e:approvals": "node tests/approval-catalogue.e2e.mjs",
+    "test:e2e:responsive": "node tests/responsive-smoke.e2e.mjs",
+    "test:e2e:renewal": "node tests/deactivated-renewal.e2e.mjs",
+    "test:e2e:rejection": "node tests/rejection-access.e2e.mjs"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.8",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.66.1",
+    "vite": "^6.0.5"
+  }
+}
